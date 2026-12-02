@@ -1,6 +1,18 @@
-# Kokoro Page Reader (Safari)
+<p align="center">
+  <img src="extension/icons/icon-128.png" width="96" height="96" alt="Kokoro Page Reader Icon">
+</p>
 
-A macOS Safari Manifest V3 Web Extension that reads any webpage aloud from any `⌥ Option + click` point using your local Apple Silicon **[Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M)** neural TTS model — 100% offline, on-demand, and zero cloud APIs.
+<h1 align="center">Kokoro Page Reader (Safari)</h1>
+
+<p align="center">
+  A macOS Safari Manifest V3 Web Extension that reads any webpage aloud from any <code>⌥ Option + click</code> point using your local Apple Silicon <a href="https://huggingface.co/hexgrad/Kokoro-82M"><strong>Kokoro-82M</strong></a> neural TTS model — 100% offline, on-demand, and zero cloud APIs.
+</p>
+
+## Screenshots
+
+| Trigger (`⌥ Option + click`) | Expanded Player | Minimized Compact Pill |
+| :---: | :---: | :---: |
+| <img src="docs/images/read-from-here-pill.png" alt="Read from here pill" width="240"> | <img src="docs/images/player-expanded.jpg" alt="Expanded Kokoro player" width="380"> | <img src="docs/images/player-minimized.jpg" alt="Minimized compact pill player" width="320"> |
 
 ## Features
 
