@@ -18,9 +18,7 @@
 
 > Voice: `af_heart` — *"Welcome to Kokoro Page Reader. Option-click any sentence in Safari to hear it read aloud offline on Apple Silicon."*
 
-https://github.com/geoter/Kokoro-Page-Reader/raw/main/docs/media/sample-kokoro.mp4
-
-- Direct audio files: [sample-kokoro.m4a](docs/media/sample-kokoro.m4a) · [sample-kokoro.mp4](docs/media/sample-kokoro.mp4)
+**[▶ Play Sample Audio (M4A)](https://github.com/geoter/Kokoro-Page-Reader/raw/main/docs/media/sample-kokoro.m4a)** · **[▶ Play Sample Video (MP4)](https://github.com/geoter/Kokoro-Page-Reader/raw/main/docs/media/sample-kokoro.mp4)**
 
 ## Features
 
