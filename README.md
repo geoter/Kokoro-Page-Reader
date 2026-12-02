@@ -14,12 +14,6 @@
 | :---: | :---: | :---: |
 | <img src="docs/images/read-from-here-pill.png" alt="Read from here pill" width="240"> | <img src="docs/images/player-expanded.jpg" alt="Expanded Kokoro player" width="380"> | <img src="docs/images/player-minimized.jpg" alt="Minimized compact pill player" width="320"> |
 
-## Sample Audio
-
-> Voice: `af_heart` — *"Welcome to Kokoro Page Reader. Option-click any sentence in Safari to hear it read aloud offline on Apple Silicon."*
-
-**[▶ Play Sample Audio (M4A)](https://github.com/geoter/Kokoro-Page-Reader/raw/main/docs/media/sample-kokoro.m4a)** · **[▶ Play Sample Video (MP4)](https://github.com/geoter/Kokoro-Page-Reader/raw/main/docs/media/sample-kokoro.mp4)**
-
 ## Features
 
 - **Click-to-read anywhere**: `⌥ Option + click` any sentence to reveal **Read from here**; once the player is open, `⌥ Option + click` jumps directly to any other sentence without an extra click.
