@@ -1,0 +1,18 @@
+# macOS & Xcode
+.DS_Store
+build/
+dist/
+*.xcarchive
+*.dmg
+*.zip
+**/DerivedData/
+**/xcuserdata/
+
+# Python
+**/__pycache__/
+*.py[cod]
+.venv/
+
+# Downloaded model & voice weights (fetched via scripts/setup-local-kokoro.sh)
+server/models/
+server/voices/*.pt

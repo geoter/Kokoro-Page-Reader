@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "Kokoro Page Reader",
+  "description": "Read webpages aloud from any Option/Alt+clicked point using local Kokoro-82M neural TTS.",
+  "version": "1.0.0",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png",
+    "256": "icons/icon-256.png"
+  },
+  "permissions": [
+    "storage",
+    "nativeMessaging"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1/*"
+  ],
+  "background": {
+    "scripts": [
+      "shared/tts-core.js",
+      "background/cache-store.js",
+      "background/background.js"
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "all_frames": false,
+      "run_at": "document_idle",
+      "css": [
+        "content/content.css"
+      ],
+      "js": [
+        "shared/tts-core.js",
+        "content/dom-reader.js",
+        "content/player-controller.js",
+        "content/content.js"
+      ]
+    }
+  ]
+}
